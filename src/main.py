@@ -10,7 +10,7 @@ if __name__ == '__main__':
     twitter_api_extractor = ExtractTwitterApi()
     query_params = {
         "query": "Engenharia de Dados",
-        "start_time": datetime.now() + timedelta(-1),
+        "start_time": datetime.now() + timedelta(-7),
         "end_time": datetime.now()
     }
     data = twitter_api_extractor.extract_tweets(query_params)

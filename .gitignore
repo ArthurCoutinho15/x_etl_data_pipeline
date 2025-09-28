@@ -217,3 +217,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+airflow-webserver
+airflow.cfg
+airflow.db
+standalone_admin_password.txt
+webserver_config.py
+latest
+logs

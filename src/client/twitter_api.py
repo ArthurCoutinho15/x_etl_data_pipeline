@@ -42,13 +42,17 @@ class ExtractTwitterApi:
         
         result = self.get_request_api(url)
         data.append(result)
-    
-        while "next_token" in result.get("meta", {}):
+
+        count = 1
+        while "next_token" in result.get("meta", {}) and count <= 10:
             next_token = result["meta"]["next_token"]
             
             url_pagination = f"{url}&next_token={next_token}"
+            print(f'url #{count} | {url_pagination}')
             
             result = self.get_request_api(url_pagination)
             data.append(result)
+            
+            count += 1
             
         return data
